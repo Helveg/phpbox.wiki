@@ -1,0 +1,1 @@
+Files can be created (not through chunked upload), file info updated, locked, unlocked, moved, copied and deleted. More to come
